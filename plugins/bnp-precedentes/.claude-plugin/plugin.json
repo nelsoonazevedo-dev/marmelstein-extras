@@ -1,0 +1,1 @@
+{"name":"bnp-precedentes","version":"0.1.0","description":"Servidor MCP do Banco Nacional de Precedentes (BNP/PAGEA) do CNJ: busca precedentes vinculantes do STF e STJ.","author":{"name":"George Marmelstein"},"repository":"https://github.com/georgemarmelstein/bnp-api","license":"MIT"}

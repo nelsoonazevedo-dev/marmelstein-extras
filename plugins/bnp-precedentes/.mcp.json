@@ -1,0 +1,1 @@
+{"mcpServers":{"bnp-api":{"command":"uvx","args":["--with","mcp<2","--from","git+https://github.com/georgemarmelstein/bnp-api","bnp-api"]}}}
